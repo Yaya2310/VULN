@@ -1,7 +1,7 @@
 Flask==1.1.2
 requests==2.18.4
 jinja2==2.11.2
-markupsafe==1.1.1
+markupsafe==3.0.3
 itsdangerous==1.1.0
 werkzeug==1.0.1
 click==7.1.2
